@@ -1,0 +1,110 @@
+Train Coach Management System in C
+
+A Data Structures project developed in C using Doubly Linked List and Circular Linked List to manage train coaches and railway stations efficiently.
+
+1. Project Overview
+
+The Train Coach Management System is designed to manage train coaches and railway routes using linked list data structures.
+
+The project implements two types of linked lists:
+
+- Doubly Linked List: Used to manage train coaches.
+- Circular Linked List: Used to manage railway stations and circular routes.
+
+2. Data Structures Used
+
+A. Doubly Linked List – Train Coach Management
+
+A Doubly Linked List is used to manage train coaches because it supports traversal in both forward and backward directions.
+
+Pointers:
+
+- "prev": Points towards the previous coach (Engine direction).
+- "next": Points towards the next coach (Guard direction).
+
+Features:
+
+- Add a coach.
+- Remove a coach.
+- Search for a coach.
+- Display coaches in forward direction.
+- Display coaches in backward direction.
+
+B. Circular Linked List – Train Route Management
+
+A Circular Linked List is used to manage railway stations because the last station connects back to the first station.
+
+Pointer:
+
+- "next": Points to the next station.
+- "last->next = head": Connects the last station to the first station.
+
+Features:
+
+- Add a station.
+- Display the complete circular route.
+- Move the train to the next station.
+- Maintain continuous route navigation.
+
+3. Structure Definitions
+
+Coach Structure (Doubly Linked List)
+
+struct Coach {
+    int coachNo;
+    char coachType[30];
+    int seats;
+    struct Coach* prev;
+    struct Coach* next;
+};
+
+Station Structure (Circular Linked List)
+
+struct Station {
+    char name[40];
+    struct Station* next;
+};
+
+4. Technologies Used
+
+- Programming Language: C
+- Concepts: Data Structures
+- Data Structures: Doubly Linked List and Circular Linked List
+- Compiler: GCC
+- Development Tools: Dev-C++, Code::Blocks, OnlineGDB
+
+5. How to Compile and Run
+
+Step 1: Compile the source code.
+
+gcc train_management.c -o train
+
+Step 2: Execute the program.
+
+./train
+
+On Windows:
+
+train.exe
+
+6. Project File Structure
+
+Train-Coach-Management-System/
+│
+├── train_management.c
+└── README.md
+
+7. Learning Outcomes
+
+- Understanding Doubly Linked Lists.
+- Understanding Circular Linked Lists.
+- Implementing insertion and deletion operations.
+- Performing forward and backward traversal.
+- Managing dynamic memory using pointers.
+- Applying data structures to a railway management scenario.
+
+8. Conclusion
+
+The Train Coach Management System demonstrates the practical implementation of linked list data structures in C. It provides an organized approach to managing train coaches and railway stations while demonstrating the importance of pointers, dynamic memory allocation, and linked list operations.
+
+made by Nikhil suthar
